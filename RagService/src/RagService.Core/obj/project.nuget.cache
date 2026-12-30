@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "PJe83LG78E8=",
+  "success": true,
+  "projectFilePath": "/home/altanie/Documents/Projects/RagService/src/RagService.Core/RagService.Core.csproj",
+  "expectedPackageFiles": [
+    "/home/altanie/.nuget/packages/microsoft.netcore.app.ref/8.0.34/microsoft.netcore.app.ref.8.0.34.nupkg.sha512",
+    "/home/altanie/.nuget/packages/microsoft.aspnetcore.app.ref/8.0.34/microsoft.aspnetcore.app.ref.8.0.34.nupkg.sha512"
+  ],
+  "logs": []
+}

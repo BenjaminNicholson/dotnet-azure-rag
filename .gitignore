@@ -1,0 +1,24 @@
+# Azure Functions local secrets & runtime artifacts
+local.settings.json
+*.local.settings.json
+.azure/
+
+# Azurite local storage emulator
+.azurite/
+__azurite_db_*.json
+__blobstorage__/
+__queuestorage__/
+__tablestorage__/
+
+# Environment & secrets
+.env
+.env.*
+*.pfx
+*.key
+
+# Editor & OS files
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
+.DS_Store

@@ -1,0 +1,172 @@
+{
+  "format": 1,
+  "restore": {
+    "/home/altanie/Documents/Projects/RagService/tests/RagService.Tests/RagService.Tests.csproj": {}
+  },
+  "projects": {
+    "/home/altanie/Documents/Projects/RagService/src/RagService.Core/RagService.Core.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/altanie/Documents/Projects/RagService/src/RagService.Core/RagService.Core.csproj",
+        "projectName": "RagService.Core",
+        "projectPath": "/home/altanie/Documents/Projects/RagService/src/RagService.Core/RagService.Core.csproj",
+        "packagesPath": "/home/altanie/.nuget/packages/",
+        "outputPath": "/home/altanie/Documents/Projects/RagService/src/RagService.Core/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/altanie/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "framework": "net8.0",
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "11.0.100"
+      },
+      "frameworks": {
+        "net8.0": {
+          "framework": "net8.0",
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.34, 8.0.34]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.34, 8.0.34]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/11.0.101/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/home/altanie/Documents/Projects/RagService/tests/RagService.Tests/RagService.Tests.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/altanie/Documents/Projects/RagService/tests/RagService.Tests/RagService.Tests.csproj",
+        "projectName": "RagService.Tests",
+        "projectPath": "/home/altanie/Documents/Projects/RagService/tests/RagService.Tests/RagService.Tests.csproj",
+        "packagesPath": "/home/altanie/.nuget/packages/",
+        "outputPath": "/home/altanie/Documents/Projects/RagService/tests/RagService.Tests/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/altanie/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "framework": "net8.0",
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/home/altanie/Documents/Projects/RagService/src/RagService.Core/RagService.Core.csproj": {
+                "projectPath": "/home/altanie/Documents/Projects/RagService/src/RagService.Core/RagService.Core.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "11.0.100"
+      },
+      "frameworks": {
+        "net8.0": {
+          "framework": "net8.0",
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.NET.Test.Sdk": {
+              "target": "Package",
+              "version": "[17.14.1, )"
+            },
+            "coverlet.collector": {
+              "target": "Package",
+              "version": "[6.0.4, )"
+            },
+            "xunit": {
+              "target": "Package",
+              "version": "[2.9.3, )"
+            },
+            "xunit.runner.visualstudio": {
+              "target": "Package",
+              "version": "[3.1.5, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.34, 8.0.34]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.34, 8.0.34]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/11.0.101/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/RagService.Core/RagService.Core.csproj" />
+    <Project Path="src/RagService.Functions/RagService.Functions.csproj" />
+    <Project Path="src/RagService.Infrastructure/RagService.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/RagService.Tests/RagService.Tests.csproj" />
+  </Folder>
+</Solution>

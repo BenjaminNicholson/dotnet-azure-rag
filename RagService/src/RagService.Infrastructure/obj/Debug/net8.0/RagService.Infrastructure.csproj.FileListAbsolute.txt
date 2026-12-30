@@ -1,0 +1,5 @@
+/home/altanie/Documents/Projects/RagService/src/RagService.Infrastructure/obj/Debug/net8.0/RagService.Infrastructure.csproj.AssemblyReference.cache
+/home/altanie/Documents/Projects/RagService/src/RagService.Infrastructure/obj/Debug/net8.0/RagService.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/home/altanie/Documents/Projects/RagService/src/RagService.Infrastructure/obj/Debug/net8.0/RagService.Infrastructure.AssemblyInfoInputs.cache
+/home/altanie/Documents/Projects/RagService/src/RagService.Infrastructure/obj/Debug/net8.0/RagService.Infrastructure.AssemblyInfo.cs
+/home/altanie/Documents/Projects/RagService/src/RagService.Infrastructure/obj/Debug/net8.0/RagService.Infrastructure.csproj.CoreCompileInputs.cache

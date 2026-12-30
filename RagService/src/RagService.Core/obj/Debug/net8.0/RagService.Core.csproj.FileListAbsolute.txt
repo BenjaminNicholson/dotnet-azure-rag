@@ -1,0 +1,12 @@
+/home/altanie/Documents/Projects/RagService/src/RagService.Core/bin/Debug/net8.0/RagService.Core.deps.json
+/home/altanie/Documents/Projects/RagService/src/RagService.Core/bin/Debug/net8.0/RagService.Core.dll
+/home/altanie/Documents/Projects/RagService/src/RagService.Core/bin/Debug/net8.0/RagService.Core.pdb
+/home/altanie/Documents/Projects/RagService/src/RagService.Core/obj/Debug/net8.0/RagService.Core.GeneratedMSBuildEditorConfig.editorconfig
+/home/altanie/Documents/Projects/RagService/src/RagService.Core/obj/Debug/net8.0/RagService.Core.AssemblyInfoInputs.cache
+/home/altanie/Documents/Projects/RagService/src/RagService.Core/obj/Debug/net8.0/RagService.Core.AssemblyInfo.cs
+/home/altanie/Documents/Projects/RagService/src/RagService.Core/obj/Debug/net8.0/RagService.Core.csproj.CoreCompileInputs.cache
+/home/altanie/Documents/Projects/RagService/src/RagService.Core/obj/Debug/net8.0/RagService.Core.dll
+/home/altanie/Documents/Projects/RagService/src/RagService.Core/obj/Debug/net8.0/refint/RagService.Core.dll
+/home/altanie/Documents/Projects/RagService/src/RagService.Core/obj/Debug/net8.0/RagService.Core.pdb
+/home/altanie/Documents/Projects/RagService/src/RagService.Core/obj/Debug/net8.0/ref/RagService.Core.dll
+/home/altanie/Documents/Projects/RagService/src/RagService.Core/obj/Debug/net8.0/RagServi.C399740E.Up2Date
