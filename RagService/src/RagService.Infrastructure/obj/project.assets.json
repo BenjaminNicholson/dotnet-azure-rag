@@ -89,10 +89,6 @@
           {
             "name": "Microsoft.AspNetCore.App.Ref",
             "version": "[8.0.34, 8.0.34]"
-          },
-          {
-            "name": "Microsoft.NETCore.App.Ref",
-            "version": "[8.0.34, 8.0.34]"
           }
         ],
         "frameworkReferences": {

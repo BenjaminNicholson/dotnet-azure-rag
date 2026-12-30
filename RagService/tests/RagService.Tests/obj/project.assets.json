@@ -441,6 +441,19 @@
         "runtime": {
           "bin/placeholder/RagService.Core.dll": {}
         }
+      },
+      "RagService.Infrastructure/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "dependencies": {
+          "RagService.Core": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/RagService.Infrastructure.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/RagService.Infrastructure.dll": {}
+        }
       }
     }
   },
@@ -1016,12 +1029,18 @@
       "type": "project",
       "path": "../../src/RagService.Core/RagService.Core.csproj",
       "msbuildProject": "../../src/RagService.Core/RagService.Core.csproj"
+    },
+    "RagService.Infrastructure/1.0.0": {
+      "type": "project",
+      "path": "../../src/RagService.Infrastructure/RagService.Infrastructure.csproj",
+      "msbuildProject": "../../src/RagService.Infrastructure/RagService.Infrastructure.csproj"
     }
   },
   "projectFileDependencyGroups": {
     "net8.0": [
       "Microsoft.NET.Test.Sdk >= 17.14.1",
       "RagService.Core >= 1.0.0",
+      "RagService.Infrastructure >= 1.0.0",
       "coverlet.collector >= 6.0.4",
       "xunit >= 2.9.3",
       "xunit.runner.visualstudio >= 3.1.5"
@@ -1055,6 +1074,9 @@
           "projectReferences": {
             "/home/altanie/Documents/Projects/RagService/src/RagService.Core/RagService.Core.csproj": {
               "projectPath": "/home/altanie/Documents/Projects/RagService/src/RagService.Core/RagService.Core.csproj"
+            },
+            "/home/altanie/Documents/Projects/RagService/src/RagService.Infrastructure/RagService.Infrastructure.csproj": {
+              "projectPath": "/home/altanie/Documents/Projects/RagService/src/RagService.Infrastructure/RagService.Infrastructure.csproj"
             }
           }
         }
@@ -1107,10 +1129,6 @@
         "downloadDependencies": [
           {
             "name": "Microsoft.AspNetCore.App.Ref",
-            "version": "[8.0.34, 8.0.34]"
-          },
-          {
-            "name": "Microsoft.NETCore.App.Ref",
             "version": "[8.0.34, 8.0.34]"
           }
         ],

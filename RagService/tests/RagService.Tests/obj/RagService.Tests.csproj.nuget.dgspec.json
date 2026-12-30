@@ -60,9 +60,76 @@
             {
               "name": "Microsoft.AspNetCore.App.Ref",
               "version": "[8.0.34, 8.0.34]"
-            },
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/11.0.101/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/home/altanie/Documents/Projects/RagService/src/RagService.Infrastructure/RagService.Infrastructure.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/altanie/Documents/Projects/RagService/src/RagService.Infrastructure/RagService.Infrastructure.csproj",
+        "projectName": "RagService.Infrastructure",
+        "projectPath": "/home/altanie/Documents/Projects/RagService/src/RagService.Infrastructure/RagService.Infrastructure.csproj",
+        "packagesPath": "/home/altanie/.nuget/packages/",
+        "outputPath": "/home/altanie/Documents/Projects/RagService/src/RagService.Infrastructure/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/altanie/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "framework": "net8.0",
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/home/altanie/Documents/Projects/RagService/src/RagService.Core/RagService.Core.csproj": {
+                "projectPath": "/home/altanie/Documents/Projects/RagService/src/RagService.Core/RagService.Core.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "11.0.100"
+      },
+      "frameworks": {
+        "net8.0": {
+          "framework": "net8.0",
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
             {
-              "name": "Microsoft.NETCore.App.Ref",
+              "name": "Microsoft.AspNetCore.App.Ref",
               "version": "[8.0.34, 8.0.34]"
             }
           ],
@@ -100,6 +167,9 @@
             "projectReferences": {
               "/home/altanie/Documents/Projects/RagService/src/RagService.Core/RagService.Core.csproj": {
                 "projectPath": "/home/altanie/Documents/Projects/RagService/src/RagService.Core/RagService.Core.csproj"
+              },
+              "/home/altanie/Documents/Projects/RagService/src/RagService.Infrastructure/RagService.Infrastructure.csproj": {
+                "projectPath": "/home/altanie/Documents/Projects/RagService/src/RagService.Infrastructure/RagService.Infrastructure.csproj"
               }
             }
           }
@@ -152,10 +222,6 @@
           "downloadDependencies": [
             {
               "name": "Microsoft.AspNetCore.App.Ref",
-              "version": "[8.0.34, 8.0.34]"
-            },
-            {
-              "name": "Microsoft.NETCore.App.Ref",
               "version": "[8.0.34, 8.0.34]"
             }
           ],

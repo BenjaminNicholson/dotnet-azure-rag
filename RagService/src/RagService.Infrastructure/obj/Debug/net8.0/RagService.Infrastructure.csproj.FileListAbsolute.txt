@@ -14,3 +14,6 @@
 /home/altanie/Documents/Projects/RagService/src/RagService.Infrastructure/obj/Debug/net8.0/refint/RagService.Infrastructure.dll
 /home/altanie/Documents/Projects/RagService/src/RagService.Infrastructure/obj/Debug/net8.0/RagService.Infrastructure.pdb
 /home/altanie/Documents/Projects/RagService/src/RagService.Infrastructure/obj/Debug/net8.0/ref/RagService.Infrastructure.dll
+/home/altanie/Documents/Projects/RagService/src/RagService.Functions/bin/output/RagService.Infrastructure.deps.json
+/home/altanie/Documents/Projects/RagService/src/RagService.Functions/bin/output/RagService.Infrastructure.dll
+/home/altanie/Documents/Projects/RagService/src/RagService.Functions/bin/output/RagService.Infrastructure.pdb
