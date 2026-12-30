@@ -3,3 +3,14 @@
 /home/altanie/Documents/Projects/RagService/src/RagService.Infrastructure/obj/Debug/net8.0/RagService.Infrastructure.AssemblyInfoInputs.cache
 /home/altanie/Documents/Projects/RagService/src/RagService.Infrastructure/obj/Debug/net8.0/RagService.Infrastructure.AssemblyInfo.cs
 /home/altanie/Documents/Projects/RagService/src/RagService.Infrastructure/obj/Debug/net8.0/RagService.Infrastructure.csproj.CoreCompileInputs.cache
+/home/altanie/Documents/Projects/RagService/src/RagService.Infrastructure/bin/Debug/net8.0/RagService.Infrastructure.deps.json
+/home/altanie/Documents/Projects/RagService/src/RagService.Infrastructure/bin/Debug/net8.0/RagService.Infrastructure.dll
+/home/altanie/Documents/Projects/RagService/src/RagService.Infrastructure/bin/Debug/net8.0/RagService.Infrastructure.pdb
+/home/altanie/Documents/Projects/RagService/src/RagService.Infrastructure/bin/Debug/net8.0/RagService.Core.dll
+/home/altanie/Documents/Projects/RagService/src/RagService.Infrastructure/bin/Debug/net8.0/RagService.Core.pdb
+/home/altanie/Documents/Projects/RagService/src/RagService.Infrastructure/obj/Debug/net8.0/RagService.Infrastructure.sourcelink.json
+/home/altanie/Documents/Projects/RagService/src/RagService.Infrastructure/obj/Debug/net8.0/RagServi.EA7F26BB.Up2Date
+/home/altanie/Documents/Projects/RagService/src/RagService.Infrastructure/obj/Debug/net8.0/RagService.Infrastructure.dll
+/home/altanie/Documents/Projects/RagService/src/RagService.Infrastructure/obj/Debug/net8.0/refint/RagService.Infrastructure.dll
+/home/altanie/Documents/Projects/RagService/src/RagService.Infrastructure/obj/Debug/net8.0/RagService.Infrastructure.pdb
+/home/altanie/Documents/Projects/RagService/src/RagService.Infrastructure/obj/Debug/net8.0/ref/RagService.Infrastructure.dll

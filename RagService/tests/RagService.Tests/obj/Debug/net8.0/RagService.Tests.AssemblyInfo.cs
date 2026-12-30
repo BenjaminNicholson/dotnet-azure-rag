@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("RagService.Tests")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b82c54ccde082ffa1f062ec275ef63d64483ddad")]
 [assembly: System.Reflection.AssemblyProductAttribute("RagService.Tests")]
 [assembly: System.Reflection.AssemblyTitleAttribute("RagService.Tests")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
